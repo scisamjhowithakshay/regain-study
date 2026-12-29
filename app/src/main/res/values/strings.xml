@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReGain Study</string>
+    <string name="accessibility_service_label">ReGain Focus Guard</string>
+    <string name="accessibility_service_description">Detects distracting apps, YouTube Shorts, Instagram Reels, and blocked study-breaker websites on-device so ReGain Study can bring you back to your study goals. All data stays 100% private on your phone.</string>
+</resources>
